@@ -4,6 +4,7 @@
 Resources:
 
 - [Fornax Quick Start Guide](https://docs.fornax.sciencecloud.nasa.gov/quick-start)
+- [Sign up for a Fornax account](https://docs.fornax.sciencecloud.nasa.gov/quick-start#get-an-account) (please register before the meeting if you can)
 
 ## Agenda
 

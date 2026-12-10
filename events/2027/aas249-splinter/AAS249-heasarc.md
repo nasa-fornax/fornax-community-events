@@ -15,7 +15,7 @@
 
 ### HEASARC Overview
 
-We briefly introduce NASA's High Energy Astrophysics Science Archive Research Center (HEASARC).
+We briefly introduce the High Energy Astrophysics Science Archive Research Center (HEASARC), what we do, and our involvement with NASA's Fornax Initiative.
 
 ### Discovering HEASARC data
 
@@ -33,9 +33,7 @@ and demonstrate the following:
 - FViewer, the brand-new replacement for HEASoft's legacy `fv` FITS viewer.
 - A new plugin for showing XSPEC plots in Fornax's Jupyter interface.
 
-Also, a tool called `notebook-intelligence` (not produced by HEASARC) has been
-
-We also talk about the widely-used `notebook-intelligence` plugin, which has been made available on Fornax to support scientists who wish to bring their AI API keys to the platform.
+We also talk about the `notebook-intelligence` plugin, which has recently been made available on Fornax to support scientists who wish to bring their AI API keys to the platform.
 
 ### What do high-energy workflows look like on Fornax?
 

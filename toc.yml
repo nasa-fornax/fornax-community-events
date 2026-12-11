@@ -12,7 +12,7 @@ project:
           file: events/2027/aas249-splinter/AAS249-euclid.md
         - title: "Module 3: SPHEREx DR1"
           file: events/2027/aas249-splinter/AAS249-spherex.md
-        - title: "Module 4: HEASARC"
+        - title: "Module 4: High-Energy Astrophysics"
           file: events/2027/aas249-splinter/AAS249-heasarc.md
         - title: "Module 5: TESS & JWST"
           file: events/2027/aas249-splinter/AAS249-tess-jwst.md

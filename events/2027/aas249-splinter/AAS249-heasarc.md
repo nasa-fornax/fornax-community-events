@@ -1,5 +1,5 @@
 (aas249-heasarc)=
-# Module 4: HEASARC
+# Module 4:  High-Energy Astrophysics - Cloud Data Discovery and Analysis
 
 ## Agenda
 
